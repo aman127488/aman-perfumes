@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glittered Perfume</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{background:#080808;color:white;font-family:Arial,sans-serif}
+header{text-align:center;padding:35px 15px;background:#111;border-bottom:3px solid #d4af37}
+header h1{color:#d4af37;font-size:42px;letter-spacing:5px}
+header p{color:#ddd;margin-top:12px;font-size:18px}
+nav{text-align:center;background:#050505;padding:20px 10px}
+nav a{color:#d4af37;text-decoration:none;margin:12px;font-size:17px}
+nav a:hover{color:white}
+.hero{min-height:520px;background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.75)),url("https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=1400&q=80");background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px}
+.hero h2{color:#e3c04b;font-size:48px;margin-bottom:20px}
+.hero p{font-size:21px;margin-bottom:30px}
+.btn{background:#d4af37;color:black;padding:15px 30px;border:none;border-radius:7px;font-size:18px;cursor:pointer;text-decoration:none;display:inline-block}
+section{padding:60px 20px;text-align:center}
+section h2{color:#d4af37;font-size:32px;margin-bottom:35px}
+.products{display:flex;flex-wrap:wrap;justify-content:center;gap:25px}
+.card{background:#151515;border:1px solid #b99a35;border-radius:12px;width:260px;padding:18px;transition:.3s}
+.card:hover{transform:translateY(-8px);box-shadow:0 0 20px #d4af37}
+.card img{width:100%;height:230px;object-fit:cover;border-radius:8px}
+.card h3{color:#e3c04b;margin:15px 0}
+.card p{margin:10px}
+.price{color:#d4af37;font-size:21px;font-weight:bold}
+.card button{margin-top:12px}
+.about{background:#111;line-height:1.8}
+.contact p{margin:12px}
+footer{background:#050505;border-top:2px solid #d4af37;color:#d4af37;text-align:center;padding:25px}
+.sparkle{color:#f5d76e;animation:glow 1.5s infinite alternate}
+@keyframes glow{from{text-shadow:0 0 5px #d4af37}to{text-shadow:0 0 20px #fff,0 0 30px #d4af37}}
+@media(max-width:600px){header h1{font-size:29px}.hero h2{font-size:35px}nav a{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<h1 class="sparkle">GLITTERED PERFUME</h1>
+<p>✨ Sparkle With Every Scent ✨</p>
+</header>
+<nav>
+<a href="#home">Home</a><a href="#collections">Collections</a><a href="#about">About</a><a href="#contact">Contact</a>
+</nav>
+<div class="hero" id="home">
+<div><h2>DISCOVER YOUR SIGNATURE SCENT</h2><p>Luxury fragrances that make every moment special.</p><a href="#collections" class="btn">Explore Now</a></div>
+</div>
+<section id="collections">
+<h2>Our Luxury Collections</h2>
+<div class="products">
+<div class="card"><img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=500" alt="Rose perfume"><h3>Rose Elegance</h3><p>Elegant floral fragrance</p><p class="price">₹999</p><button class="btn" onclick="addCart('Rose Elegance')">Add to Cart</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=500" alt="Luxury perfume"><h3>Golden Oud</h3><p>Rich and luxurious scent</p><p class="price">₹1,499</p><button class="btn" onclick="addCart('Golden Oud')">Add to Cart</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=500" alt="Perfume bottle"><h3>Midnight Glow</h3><p>Fresh and captivating scent</p><p class="price">₹1,199</p><button class="btn" onclick="addCart('Midnight Glow')">Add to Cart</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?w=500" alt="Perfume gift"><h3>Luxury Gift Box</h3><p>A perfect gift for special days</p><p class="price">₹1,999</p><button class="btn" onclick="addCart('Luxury Gift Box')">Add to Cart</button></div>
+</div>
+</section>
+<section class="about" id="about"><h2>About Glittered Perfume</h2><p>Welcome to Glittered Perfume! Discover beautiful fragrances created to make every moment unforgettable. Experience elegance, luxury and confidence with every drop.</p></section>
+<section class="contact" id="contact"><h2>Contact Us</h2><p>Email: glitteredperfume@gmail.com</p><p>Location: Erode, Tamil Nadu</p><p>✨ Thank you for visiting our store! ✨</p></section>
+<footer><p>© 2026 Glittered Perfume | All Rights Reserved</p></footer>
+<script>
+function addCart(product){alert(product + " added to your cart!");}
+</script>
+</body>
+</html>
